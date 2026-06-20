@@ -1,0 +1,2036 @@
+{
+  "name": "oh-my-agent",
+  "version": "8.45.1",
+  "releaseDate": "2026-06-08T03:40:52.717Z",
+  "repository": "https://github.com/first-fluke/oh-my-agent",
+  "files": [
+    {
+      "path": ".agents/agents/architecture-reviewer.md",
+      "sha256": "2206377cf0c1738a9052472d606f189638967871fbc089f8cc62d62a48aafea8",
+      "size": 1808
+    },
+    {
+      "path": ".agents/agents/backend-engineer.md",
+      "sha256": "ca6e8e2772460e01e58d415050b15f1aa4a9b992d6949af9b3a31f0c1aaaa4bf",
+      "size": 1743
+    },
+    {
+      "path": ".agents/agents/db-engineer.md",
+      "sha256": "f2cdb1f800658c4d17448099c269da8c05fcf406428629f6ac0fa37c85226f3d",
+      "size": 1446
+    },
+    {
+      "path": ".agents/agents/debug-investigator.md",
+      "sha256": "245a7bdf523c2dcd69bee5cb4a61f15d7413768efa11c7200d4c7ef7a0b79ec0",
+      "size": 1591
+    },
+    {
+      "path": ".agents/agents/docs-curator.md",
+      "sha256": "d2ca4cbb3b5a96cb6dde993e048c153006d5c7f07d0a96af4cd1a27aeddc9bfd",
+      "size": 3913
+    },
+    {
+      "path": ".agents/agents/frontend-engineer.md",
+      "sha256": "53ab22470fdd3a7478bc1d8b2998de469a3c5fef4878656b8b4b0a094adef315",
+      "size": 1477
+    },
+    {
+      "path": ".agents/agents/mobile-engineer.md",
+      "sha256": "8b6e9be94b5c48f84c85bef271b04f41c37260eb99afc37cc3761743871f67eb",
+      "size": 1273
+    },
+    {
+      "path": ".agents/agents/pm-planner.md",
+      "sha256": "c2f0dfd1437a1f83415f052bb842fff2a06d820a2b2a301bf69e9eea64aa1744",
+      "size": 1849
+    },
+    {
+      "path": ".agents/agents/qa-reviewer.md",
+      "sha256": "70f15a00da2adf8e65f1908a97761f0150971a0fa49f17dc0271cfc208e5187b",
+      "size": 1957
+    },
+    {
+      "path": ".agents/agents/tf-infra-engineer.md",
+      "sha256": "6c6164bb149c928e1b8bec7a80f9f5d8c6dd515fc9156a99ca61874c4cd4ba04",
+      "size": 1788
+    },
+    {
+      "path": ".agents/agents/variants/agent-variant.schema.json",
+      "sha256": "0d0f400db864493ea61cdf616cf781e4343210ecc466675da479e9d2a98778f2",
+      "size": 2271
+    },
+    {
+      "path": ".agents/agents/variants/claude.json",
+      "sha256": "5d4eb4338611b359c0c86b7a2efcf6c434efbb45fee88cbd080e9c9ff22b76b4",
+      "size": 1011
+    },
+    {
+      "path": ".agents/agents/variants/codex.json",
+      "sha256": "fd00a6a6429d9746d33bcc3411942c116ca6601592c153b46d79e64b67c93cb7",
+      "size": 1394
+    },
+    {
+      "path": ".agents/agents/variants/cursor.json",
+      "sha256": "4bbafc6eac58357a0b3a3f5049362d06c86a9882ff2783cfc901221b7478fd90",
+      "size": 1059
+    },
+    {
+      "path": ".agents/agents/variants/gemini.json",
+      "sha256": "7e71983a2171cbf924e97279cb9efa87b47a3690ee783840e6300f09b25f1f49",
+      "size": 700
+    },
+    {
+      "path": ".agents/agents/variants/grok.json",
+      "sha256": "e868c77406ba8fb984a2e16e0d9bf294ade9120b071aa2eb727515ebc5927a44",
+      "size": 782
+    },
+    {
+      "path": ".agents/agents/variants/kiro.json",
+      "sha256": "5239add621db4c4ab4079bd5404e339fb73f3ae4edb11dcdcdaa59a1ba0b21af",
+      "size": 961
+    },
+    {
+      "path": ".agents/config/defaults.yaml",
+      "sha256": "5651f86c002c36604aa45d199d996007ceac1ae5e7de478865f302bd47f502d9",
+      "size": 7044
+    },
+    {
+      "path": ".agents/eval/oma-scholar/_rollouts/69cf97a7b7bfbc2f.json",
+      "sha256": "b0ca1fe950baad86bbf278cd8676a44ee41e973b5087fcd57d3bfc2177843f24",
+      "size": 38370
+    },
+    {
+      "path": ".agents/eval/oma-scholar/anti-fabrication-doi.yaml",
+      "sha256": "0b3e842ac9385b833f6a7c9d7cbbfff2aed9231dfea42ef5c7ce8ef07e712692",
+      "size": 369
+    },
+    {
+      "path": ".agents/eval/oma-scholar/claims-only-partial-fetch.yaml",
+      "sha256": "7f84c7be1fd3e46e8cddc0ac977bfd94c86ae904f7f026ee4db153c56025cc93",
+      "size": 573
+    },
+    {
+      "path": ".agents/eval/oma-scholar/lint-before-share.yaml",
+      "sha256": "c7afd92382dfb374e91736d94ca4cab7f390e93b0803b7bdbc7423ff26308843",
+      "size": 387
+    },
+    {
+      "path": ".agents/eval/oma-scholar/openalex-fallback-old-paper.yaml",
+      "sha256": "bb3b8fbc46f11de953869ecf8a1eb82e1ab11d84a05425df7f41eb2d2965a33b",
+      "size": 424
+    },
+    {
+      "path": ".agents/eval/oma-scholar/provenance-single-actor.yaml",
+      "sha256": "f70e8b2c2aa45b4b3f623824f64242c0ec2a2b28d2fddf8f3b61bc4693841232",
+      "size": 417
+    },
+    {
+      "path": ".agents/eval/oma-scholar/spec-version-profile.yaml",
+      "sha256": "93affb9115bb0415d5ca73f2734226fa915f0756cacef72bf5451f187ba8cf73",
+      "size": 337
+    },
+    {
+      "path": ".agents/hooks/core/agentmemory-client.ts",
+      "sha256": "170b409033fa96141cd3ccb5dfe037b5484c79df0c3602caf6cecf5f27bdd4a9",
+      "size": 7585
+    },
+    {
+      "path": ".agents/hooks/core/agy-input.ts",
+      "sha256": "26921d90dbefc30a723e0ae1e14efefa9c20b0d23222b758f882e96d9effd80f",
+      "size": 2592
+    },
+    {
+      "path": ".agents/hooks/core/constants.ts",
+      "sha256": "b57e5722505d424713cd60c73a2b7e94ce6d4967bf96e6001b37fdfb2b88aa25",
+      "size": 1877
+    },
+    {
+      "path": ".agents/hooks/core/filter-test-output.sh",
+      "sha256": "b03fd019a4ab095f2eaf717d368be00825ce43be39942c5620a7cdf9192355e7",
+      "size": 1564
+    },
+    {
+      "path": ".agents/hooks/core/fs-utils.ts",
+      "sha256": "711e81167fbf6b25a09c158c9f0cb78febf45fa5f5ed1552a901863610934337",
+      "size": 932
+    },
+    {
+      "path": ".agents/hooks/core/grok-context.ts",
+      "sha256": "d8a10213bcafa908a895ab709c9a219ccd6f8d7917d77c184b8d37e0f40ccc35",
+      "size": 2835
+    },
+    {
+      "path": ".agents/hooks/core/hook-output.ts",
+      "sha256": "a546646005651f2bd376be48c62c7db45121271c27dd0d0b81d700410fb85c63",
+      "size": 4965
+    },
+    {
+      "path": ".agents/hooks/core/hud.ts",
+      "sha256": "79e2887a6c6488814353717f64d3fa8ed4e6c499fde87f9779d1320cf0eca559",
+      "size": 13747
+    },
+    {
+      "path": ".agents/hooks/core/inject-log.ts",
+      "sha256": "cfb81db08ae56b12395aea6f935896fe0af085a2f9b62f0bf1d0a64cc64d6a46",
+      "size": 4804
+    },
+    {
+      "path": ".agents/hooks/core/keyword-detector.ts",
+      "sha256": "0d80cbf4af7a0bf89ad8c5265640b501d1444c31e9d6bed90eac725289659c8d",
+      "size": 29599
+    },
+    {
+      "path": ".agents/hooks/core/persistent-mode.ts",
+      "sha256": "c824a8bc4ebeb8d1212e5a518a7fd5b71b4cfccac8020f8968a8ef77bbf565aa",
+      "size": 10844
+    },
+    {
+      "path": ".agents/hooks/core/skill-injector.ts",
+      "sha256": "82fb9b3af2ab361a92092128fa9696a7fe4e6cfb4e7c8e6d2244f45fe86dc757",
+      "size": 19432
+    },
+    {
+      "path": ".agents/hooks/core/state-boundary.ts",
+      "sha256": "91ea831f68888abbfc05230c381bc31f256f9643786b4333391120385aa73b4e",
+      "size": 9800
+    },
+    {
+      "path": ".agents/hooks/core/state-emit.ts",
+      "sha256": "f160d9797f91c85471825016db62b299532da721f51fbdaed3633906eb50665e",
+      "size": 5177
+    },
+    {
+      "path": ".agents/hooks/core/state-marker.ts",
+      "sha256": "9ca6434db300df884b63545cf68139b5be65cf5b0779987e7bf71f4739670556",
+      "size": 3684
+    },
+    {
+      "path": ".agents/hooks/core/test-filter.ts",
+      "sha256": "1a967e00b0fff53dfdf62b844f7194491438cf606d36505a71593306de34d8eb",
+      "size": 7063
+    },
+    {
+      "path": ".agents/hooks/core/triggers.json",
+      "sha256": "17601b2491978d415553d49e51dc12f919b9d44ea7c82b5b2b0c61210cad13c0",
+      "size": 83418
+    },
+    {
+      "path": ".agents/hooks/core/types.ts",
+      "sha256": "5761a667193df5a546b178df7d06010fab44b9c2ff7e0d120fef7c7775e627a0",
+      "size": 3530
+    },
+    {
+      "path": ".agents/hooks/core/vendor-renderer.ts",
+      "sha256": "ee74ce6ba5c2a3654c24b766c2c8730e2916bf6b5bc15b229caf9946cee1aad8",
+      "size": 1466
+    },
+    {
+      "path": ".agents/hooks/variants/antigravity.json",
+      "sha256": "1903c5bf8fc2fb1d93531f1a14e34c3e1bd8da00f6022919d5aeb48d25c8eef9",
+      "size": 766
+    },
+    {
+      "path": ".agents/hooks/variants/claude.json",
+      "sha256": "7415cc1b090912e639b3eb5d97ac16daa019c89c92c4b9f13461d0f098f90323",
+      "size": 879
+    },
+    {
+      "path": ".agents/hooks/variants/codex.json",
+      "sha256": "d26230c9f5990f1eb74231d3bea3f506a46dccaa92b6758deafeef6fd3735c61",
+      "size": 763
+    },
+    {
+      "path": ".agents/hooks/variants/cursor.json",
+      "sha256": "41b48f9533bd16997ac31648c7e289edf004d72fdf81f0ef89b4c56e97ad52cf",
+      "size": 756
+    },
+    {
+      "path": ".agents/hooks/variants/gemini.json",
+      "sha256": "52318f3dffafae0c8b149aa1207ef8bd446a859e8f835939db0b10a195218c9f",
+      "size": 1085
+    },
+    {
+      "path": ".agents/hooks/variants/grok.json",
+      "sha256": "5970dc503db7d6764d13e3b9342fcd932acd7604d2ef289ee9400fb1ad7032f9",
+      "size": 672
+    },
+    {
+      "path": ".agents/hooks/variants/hook-variant.schema.json",
+      "sha256": "6aa1ec708fe6fa456666b6e74278f5ea30d19a0be7084dca9e6cec9d5879e739",
+      "size": 4389
+    },
+    {
+      "path": ".agents/hooks/variants/kiro.json",
+      "sha256": "15de7c15a8484e06bcd7376713e729063238b69287d40b3690441d022ffe7438",
+      "size": 641
+    },
+    {
+      "path": ".agents/hooks/variants/pi/README.md",
+      "sha256": "e95bed1d712304f6b4b675773d0b3f1ba23300c80d88345e549c9a5154c96c4e",
+      "size": 3005
+    },
+    {
+      "path": ".agents/hooks/variants/pi/index.ts",
+      "sha256": "06f273d76e2a051943a4558a45d178b4f08fbb4d6c8ff986af08a9110d2b1cfc",
+      "size": 4840
+    },
+    {
+      "path": ".agents/hooks/variants/qwen.json",
+      "sha256": "32386120663e157472eec8debc99af3187b614d5d061b672189e5c1e1591bea8",
+      "size": 719
+    },
+    {
+      "path": ".agents/mcp.json",
+      "sha256": "c8cc899ec797c6f848656706d6a0fafd72416cb4f6ebcba4a2635860731d3ab3",
+      "size": 2003
+    },
+    {
+      "path": ".agents/mcp_config.json",
+      "sha256": "81e8363cbb78a666513724cc06d869de10be8fa35fae27f50142f067678bb5fa",
+      "size": 624
+    },
+    {
+      "path": ".agents/oma-config.yaml",
+      "sha256": "8aa8c228297496697df2a44b290c9b111a23e34ecb01c5ac5e8e1854c9708247",
+      "size": 10394
+    },
+    {
+      "path": ".agents/rules/backend.md",
+      "sha256": "0a5c06e1ee948c81914a5afdf69769c22768932ad88b5b148fa9a8e78307be28",
+      "size": 2125
+    },
+    {
+      "path": ".agents/rules/commit.md",
+      "sha256": "46e862897183decd398112d809e2e87e5fb1b117f4dd3ea83ab9abdddd21202b",
+      "size": 828
+    },
+    {
+      "path": ".agents/rules/database.md",
+      "sha256": "2b4a3975c87d224d1f4cac9341a097139ee05a003e7b20d9bb5060cbbb8e66b6",
+      "size": 1791
+    },
+    {
+      "path": ".agents/rules/debug.md",
+      "sha256": "4298a60b5784d4d3bf596763a63d5d4460fc3e0c4bc0ef314b3edec0d91fe2f2",
+      "size": 428
+    },
+    {
+      "path": ".agents/rules/design.md",
+      "sha256": "b28e43a6c8fbc59a89c1370088b5f9a262746d78a866cb54886f3bf682ab9101",
+      "size": 1457
+    },
+    {
+      "path": ".agents/rules/dev-workflow.md",
+      "sha256": "a96b9cc3889de8454e92662456e7aca2f44afc5e2d0f9aac18291c581258d4be",
+      "size": 917
+    },
+    {
+      "path": ".agents/rules/frontend.md",
+      "sha256": "cda92b0e913d4c218f92dd02af79c5582344bccb50c35c85b050821ebb273006",
+      "size": 3533
+    },
+    {
+      "path": ".agents/rules/i18n-guide.md",
+      "sha256": "6f3ee72cad7758d054a25e48d0a4bb12203300b7726d716f4115697564f1fca8",
+      "size": 4424
+    },
+    {
+      "path": ".agents/rules/infrastructure.md",
+      "sha256": "dd1918ca6f9b5add9001b73f558636a50c80e5be8aa8844c9bb87c2232b64439",
+      "size": 1583
+    },
+    {
+      "path": ".agents/rules/market.md",
+      "sha256": "cfe8b5b849643623647219a3fb6ee78daa22913d6f53cb681a3b4f2bd3ab2efa",
+      "size": 1966
+    },
+    {
+      "path": ".agents/rules/mobile.md",
+      "sha256": "a7b6053bc1fbadeb326c090c960359cef476ed65eaaec07dd2624aada8edd93e",
+      "size": 672
+    },
+    {
+      "path": ".agents/rules/quality.md",
+      "sha256": "ee087ccc300e024c99c97fe406f3c1b72de03bc41ab039561b07b44ff25d6dd4",
+      "size": 647
+    },
+    {
+      "path": ".agents/skills/_shared/README.md",
+      "sha256": "ddb1b2a99935332d2e1ffabf2fdfe6084ec4f62fc3c3e88d696e24b0d45f4459",
+      "size": 986
+    },
+    {
+      "path": ".agents/skills/_shared/conditional/experiment-ledger.md",
+      "sha256": "4ead3ce293fad266c27212a4e1293abf6254cfe495f8081d2ffd5660f2e90d78",
+      "size": 3961
+    },
+    {
+      "path": ".agents/skills/_shared/conditional/exploration-loop.md",
+      "sha256": "5512acc67740a581b1927b222b30e7c054ee3e8ef4005d9db7a00956e0dacef6",
+      "size": 5459
+    },
+    {
+      "path": ".agents/skills/_shared/conditional/quality-score.md",
+      "sha256": "b29cec805d19e2dc7a46c538e12bd711d9fbbf0ad69b6a5150227f68a2a18c76",
+      "size": 4388
+    },
+    {
+      "path": ".agents/skills/_shared/core/api-contracts/README.md",
+      "sha256": "92ef7427089a37133eb3c72ae6c987ef57e366eca9ad158b59bed9e5e22638ed",
+      "size": 2102
+    },
+    {
+      "path": ".agents/skills/_shared/core/api-contracts/template.md",
+      "sha256": "c412bb070f6541972c8e835426cff9f961eaeaa5a00a713c4ba0c37e97c693b6",
+      "size": 1926
+    },
+    {
+      "path": ".agents/skills/_shared/core/clarification-protocol.md",
+      "sha256": "1ae8b62f9b34efb30cd29e2019ab444c71d49851fcd890baaabadc0fff869786",
+      "size": 6587
+    },
+    {
+      "path": ".agents/skills/_shared/core/common-checklist.md",
+      "sha256": "c5117e6913cc60a4679dd55e4a5c0c19a7128f5a56e37d2a605150970e177f0a",
+      "size": 1062
+    },
+    {
+      "path": ".agents/skills/_shared/core/context-budget.md",
+      "sha256": "db2b0fd69784ac374fb32a339c58fbbc65f5952aac76db47aba9f3d69f432aed",
+      "size": 5733
+    },
+    {
+      "path": ".agents/skills/_shared/core/context-loading.md",
+      "sha256": "d3c832dd71532a9108745865098467abc12321f5e84f4774146e50e06a0c45d5",
+      "size": 9155
+    },
+    {
+      "path": ".agents/skills/_shared/core/difficulty-guide.md",
+      "sha256": "ba100f27cd1ec1435fc0a63948889f4b1e3d532fa2183a5a88b7ee4d75eebed0",
+      "size": 2486
+    },
+    {
+      "path": ".agents/skills/_shared/core/evaluator-tuning.md",
+      "sha256": "015037467d1cb892bfebf7e336bf232844cd91398be3bbb3c57d04d9c9bd7040",
+      "size": 2849
+    },
+    {
+      "path": ".agents/skills/_shared/core/lessons-learned.md",
+      "sha256": "9c0422f8bfd93f4f3047b04a0f0cd8b48a4ed6b5d04be8c5e79dc6cc4675ba4b",
+      "size": 7860
+    },
+    {
+      "path": ".agents/skills/_shared/core/prompt-structure.md",
+      "sha256": "4e308b4d42b12e761e0156a7e3a00953fbb51b6e873404747a8e781986739250",
+      "size": 2156
+    },
+    {
+      "path": ".agents/skills/_shared/core/quality-principles.md",
+      "sha256": "db9c7bcf8550a6f3a51cf7c72c37f0f966a9a2723d8b4abb2e50322ca1936bd3",
+      "size": 2031
+    },
+    {
+      "path": ".agents/skills/_shared/core/reasoning-templates.md",
+      "sha256": "850373128da9fe9bfe26af8c198b0a6329a4b1e9fe2d56a3f8c64bd43543d06f",
+      "size": 6269
+    },
+    {
+      "path": ".agents/skills/_shared/core/session-metrics.md",
+      "sha256": "8eb555b773c95296b23c0bd17682cac4f3e227a1edf1126222534326edf40447",
+      "size": 8769
+    },
+    {
+      "path": ".agents/skills/_shared/core/skill-routing.md",
+      "sha256": "5a75fe52b5d2665b01d578f9b9b61c79e0c1d237e5eff41ec5e848ebf8243de0",
+      "size": 5066
+    },
+    {
+      "path": ".agents/skills/_shared/core/stack-verify.schema.json",
+      "sha256": "9fe40d96c42362989b72037e028e697e2b5bdcf26cce230d9043786b3a199c15",
+      "size": 1440
+    },
+    {
+      "path": ".agents/skills/_shared/core/vendor-detection.md",
+      "sha256": "fa9a844aefaff4cf2dcf0456f6344907e84d83103607fb5c0d66ed2776f8951a",
+      "size": 2359
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/event-spec.md",
+      "sha256": "5132df9398ac805fae948ad55561d1bbd926b23ea85ac65e0fa8b12be8cceac5",
+      "size": 4887
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/antigravity.md",
+      "sha256": "98fe46049859b1813145b8e196b11a51efe0fed7f2d8f679e91b45471d9950ee",
+      "size": 2638
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/claude.md",
+      "sha256": "47414379d5daeba7ea0738bc7f5582e8d05b42c53c5183465cfd6811d4d0ed3b",
+      "size": 2684
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/codex.md",
+      "sha256": "ff45f86e1c8b1dd91af18bdb5cedc0e139e613804df6139b635179f2e6acd2c8",
+      "size": 2472
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/gemini.md",
+      "sha256": "ef7478e55f48d9973d3a6869db189b2059f9bd061f2ea47b7fb8f72a12a9f4bc",
+      "size": 2230
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/grok.md",
+      "sha256": "fb7da4447bae1ed8e995291a1bbd73da0b0ec459f68756f43ce3a5c504d973da",
+      "size": 2771
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/kiro.md",
+      "sha256": "7844a32c8201b7de6c63eb273fe310b3c87c31d8ab9a425d459e6cdcd35c08ef",
+      "size": 2659
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/pi.md",
+      "sha256": "7ba055823795333a5f76436951a59f8f21dde013e8110c5b3b562bd62ab0823d",
+      "size": 2981
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/execution-protocols/qwen.md",
+      "sha256": "4ea60912b4ea69264eea0bb95ff6c620839783429e5a440362c57c14401646cf",
+      "size": 2146
+    },
+    {
+      "path": ".agents/skills/_shared/runtime/memory-protocol.md",
+      "sha256": "943b574a6c28a6067aef969a602a44a1e39c32174b16b0d95ad555397b12183e",
+      "size": 3730
+    },
+    {
+      "path": ".agents/skills/_version.json",
+      "sha256": "9da19167441c55e90124ed3eee001c2ecb7809576c4a5721593639d5377c82e2",
+      "size": 25
+    },
+    {
+      "path": ".agents/skills/oma-academic-writer/SKILL.md",
+      "sha256": "6839f1054d7497972a1a187e67e8e86f1fae7df279a09d71f19fec2b81c587e9",
+      "size": 13507
+    },
+    {
+      "path": ".agents/skills/oma-academic-writer/resources/academic-verb-tiers.md",
+      "sha256": "c27786fbe17f1df7dba3d37555359cbff77ac664cbe2cf7894c1b78a04ce5eea",
+      "size": 9546
+    },
+    {
+      "path": ".agents/skills/oma-academic-writer/resources/anti-ai-checklist.md",
+      "sha256": "bc703b2bddb25bdda9a09971771cc787a3652a6f0feb3b2bf2698e8d063b153e",
+      "size": 9405
+    },
+    {
+      "path": ".agents/skills/oma-academic-writer/resources/hedging-guide.md",
+      "sha256": "edcaf0c67bfa42c433c9b066be9c7ef8807b1747adc6fe44083bae07e7996864",
+      "size": 5463
+    },
+    {
+      "path": ".agents/skills/oma-academic-writer/resources/sentence-structure-reference.md",
+      "sha256": "5cb2d61f6459dc8ea057fad37fe9dcb8e6987e6951b0f02f777ec1fef8fe9b3d",
+      "size": 7703
+    },
+    {
+      "path": ".agents/skills/oma-architecture/SKILL.md",
+      "sha256": "53ab18dc536ff1d515f524ddff36f1032f0eaf1f4312a2c3ff820bb12c36133a",
+      "size": 8474
+    },
+    {
+      "path": ".agents/skills/oma-architecture/resources/checklist.md",
+      "sha256": "7d92ba3aadd0a4903320ebcb2204d67c16720738a6a2c4c2f0246789a3c135e7",
+      "size": 1219
+    },
+    {
+      "path": ".agents/skills/oma-architecture/resources/examples.md",
+      "sha256": "6c7b5121f5a56d1ecec29d975486449c1f77650798603c3df8e1bd1794fa6f9f",
+      "size": 1468
+    },
+    {
+      "path": ".agents/skills/oma-architecture/resources/execution-protocol.md",
+      "sha256": "e5e15445d9cb0b8d3932ca75e1c177dc8c397dca0cd858d6e84005725a1f48e5",
+      "size": 3174
+    },
+    {
+      "path": ".agents/skills/oma-architecture/resources/methodology-selection.md",
+      "sha256": "15ab64fccf7ff540d82d48045c6079a5b099e00ccfad786f9b78e195906c06ea",
+      "size": 2113
+    },
+    {
+      "path": ".agents/skills/oma-architecture/resources/output-templates.md",
+      "sha256": "f5456b9701e8123c807d578dd52cc591c25e2ff18d10c090645c586860cfa69c",
+      "size": 830
+    },
+    {
+      "path": ".agents/skills/oma-architecture/resources/stakeholder-synthesis.md",
+      "sha256": "ff8b0eb833718c9028ebc548f5d8f6c125fb861cadb225eb61322741007354dd",
+      "size": 1496
+    },
+    {
+      "path": ".agents/skills/oma-backend/SKILL.md",
+      "sha256": "be50cb3d2ac2ce290c120ae6e545afedf6b9c7ee3d7cacc5441f6daca28963b8",
+      "size": 9791
+    },
+    {
+      "path": ".agents/skills/oma-backend/resources/checklist.md",
+      "sha256": "9d0ad8c6a8b6eeaac531a604eeec73266f59af9dc8982cdd20b66b828fa556c1",
+      "size": 2013
+    },
+    {
+      "path": ".agents/skills/oma-backend/resources/error-playbook.md",
+      "sha256": "dc9fe9c8ce65a642e4b9c5f1a04ff0b86c2a5495d40580e1479bf7b4ce35ca98",
+      "size": 3636
+    },
+    {
+      "path": ".agents/skills/oma-backend/resources/examples.md",
+      "sha256": "6f03f47a54e09323d7ecc27bb46cb9b1fe6645ba495a5a4f13a93ea439350638",
+      "size": 1987
+    },
+    {
+      "path": ".agents/skills/oma-backend/resources/execution-protocol.md",
+      "sha256": "434421ce8c75d210c06821e5c060f33f14867f2c1dfb0d31a41577f48b46c345",
+      "size": 2207
+    },
+    {
+      "path": ".agents/skills/oma-backend/resources/orm-reference.md",
+      "sha256": "47d943fe16ed8861da00e2e0d6d333e8bb658d7a187db90f7e42dc397394576c",
+      "size": 3976
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/node/api-template.ts",
+      "sha256": "e61842acd15e43f5363edc7bb6aae9ff749ca89d148cdbe37ae73d376cb3b4c9",
+      "size": 8985
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/node/snippets.md",
+      "sha256": "f1a674af7696c11df774506c80c3fc2f37d97b0ee59efbc4b1d556a63c8a3cc4",
+      "size": 12477
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/node/stack.yaml",
+      "sha256": "ea2937233426a544ac069955db8eda55373393a28371165596786dc2d83879e5",
+      "size": 456
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/node/tech-stack.md",
+      "sha256": "432b7263f2c05f654aba26a830b87f473e4eb1c1e1530d1e044115042dadc500",
+      "size": 1006
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/python/api-template.py",
+      "sha256": "e2a3d51273985dbbbc39869306db48fcfb39469427b928894dda650ef894e003",
+      "size": 8656
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/python/snippets.md",
+      "sha256": "db8d747ec12cb3c3903649d379002b9a872161284781a6ef738fd211ee73153e",
+      "size": 4982
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/python/stack.yaml",
+      "sha256": "94004398bea7fb0fb01a9ce0c759edda7c461739ff8e14217742dcce3665f9c5",
+      "size": 411
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/python/tech-stack.md",
+      "sha256": "2d49467253b2f747b092f37cbcfe749abfcb796ce52ede3188c2eaa52c5858d8",
+      "size": 1394
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/rust/api-template.rs",
+      "sha256": "c536bf54632ae4897271d5af30dbf23c2b4f7abfd6177ea9e4f0069264888c08",
+      "size": 18391
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/rust/snippets.md",
+      "sha256": "125f8e70a26d850575724c69ab919c28d590aa83200c4d4b83ccc9b8cac4bc09",
+      "size": 12198
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/rust/stack.yaml",
+      "sha256": "ccb85f93e570fb3d8f08a2d3f74f250bd3e197e710fe97489f79a217a317402d",
+      "size": 473
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/rust/tech-stack.md",
+      "sha256": "b8acf3fc59bb0aa4016bf0f7da87fb1c9c5b4f9a7ea50d252c023c72b248fac3",
+      "size": 1258
+    },
+    {
+      "path": ".agents/skills/oma-backend/variants/stack.schema.json",
+      "sha256": "ce9007a2bbd5d98d38e04cca1b3238bd977356f3f7f52e43d5515d5ffde6e429",
+      "size": 2544
+    },
+    {
+      "path": ".agents/skills/oma-brainstorm/SKILL.md",
+      "sha256": "623d0748de8ab9fa3fa573324c2aa5aa5d2e49c72dd3e6adf5615faf2e41f682",
+      "size": 6906
+    },
+    {
+      "path": ".agents/skills/oma-coordination/SKILL.md",
+      "sha256": "8d3009f9dc55181d1b36607c79805e93fc3accdd78674593c942ac85cc74c47b",
+      "size": 5724
+    },
+    {
+      "path": ".agents/skills/oma-coordination/resources/examples.md",
+      "sha256": "61dd5d23e182ada4f402252bc06301668baa6c6c6259f7a375e334760735f64a",
+      "size": 2154
+    },
+    {
+      "path": ".agents/skills/oma-db/SKILL.md",
+      "sha256": "26361bb6216313b16c912e88833f9f99da960d8d5d300b74e3887048c9567257",
+      "size": 12266
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/anti-patterns.md",
+      "sha256": "4246ad275c4b7faae71a91b4131ec7ac157799c1f3672e1e2ac59be66ca3ad91",
+      "size": 7064
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/checklist.md",
+      "sha256": "18ffbcf84486d283d2dc1f50618b1167efba89204b8a87aaf7d53ce08bbfa1dd",
+      "size": 2937
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/document-templates.md",
+      "sha256": "c6b2719feda04d2c42a1717c3c4917be518b2f1b86608948966480da0326dd31",
+      "size": 2124
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/error-playbook.md",
+      "sha256": "12a6cd6255cccf1eea83a0ed10c0d82275ff2bc8e6c03b8e6d663fbcbcc243b2",
+      "size": 1243
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/examples.md",
+      "sha256": "3e76601a39667eddd8adb076c2254e6c0c335201bc8a93ab1b3629d0e5987aac",
+      "size": 4049
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/execution-protocol.md",
+      "sha256": "d065cd1f415e38b2cd3617efa2add90c4daa78107eb98bf180de4ab08327e3ad",
+      "size": 5093
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/iso-controls.md",
+      "sha256": "34292ecbb130c6a69e9d81d41f7cb7ac316a21d9d1180e99f6bc82ce6635400d",
+      "size": 3313
+    },
+    {
+      "path": ".agents/skills/oma-db/resources/vector-db.md",
+      "sha256": "6654475284858fc2e770da0f51f053d1fc402a3bf6dbcf10519694bf8bf7ea99",
+      "size": 4036
+    },
+    {
+      "path": ".agents/skills/oma-debug/SKILL.md",
+      "sha256": "6378e8fe2539ab6b702037a6377f3550f653343d410bcda9874cfbcade1c654b",
+      "size": 6251
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/bug-report-template.md",
+      "sha256": "021de904095843e60c334de68ac7fe108b91aec1b7cc496efbd5505e9d8e51b4",
+      "size": 7373
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/checklist.md",
+      "sha256": "5b27eb5fda9c244a578dfd165d54b046d402ea63d09be3204e67f7c04bb8d88b",
+      "size": 1063
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/common-patterns.md",
+      "sha256": "794be2307d9036018687c3db6b124f8f621bac6489ad758b63e3539f022614c7",
+      "size": 14982
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/debugging-checklist.md",
+      "sha256": "d2de2c1e6e32ad2c06e707eea8da5141d46e1293d7f834c1a0468d575389eaf7",
+      "size": 9935
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/error-playbook.md",
+      "sha256": "dd507f3f1073adacc39af3ff7cdcea05768c0c651ef9c6a0d58394f0f289eab9",
+      "size": 3345
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/examples.md",
+      "sha256": "d42e7f6571f25aacd296308471a9c04564e10859fdd58a37908309a5e25fb61c",
+      "size": 2261
+    },
+    {
+      "path": ".agents/skills/oma-debug/resources/execution-protocol.md",
+      "sha256": "4c01b00ae8dd0d30a4deedb69c0d4a30565a48bcceec5ba5f7e849b9ead1a99b",
+      "size": 2371
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/SKILL.md",
+      "sha256": "493efa0e99cfe7f49b2510c33e96628c0de0a3de4b8bbdea3389a2830273129c",
+      "size": 21589
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/resources/config.md",
+      "sha256": "8ad95c7cb0495d6d99a61920d99df2763b022ca0b831f5c7eb3474e0e0e0334a",
+      "size": 9037
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/resources/matchers.md",
+      "sha256": "44947387b1bf7b74065818a9e32c40f2d0c108a98ff4ab2e88edb89df0f2f117",
+      "size": 9196
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/resources/pr-review.md",
+      "sha256": "1c7872775c31ea36bdc2a29f56e72c1b64e1a3456c393499e18f7e3c57d935c3",
+      "size": 7383
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/resources/scanning.md",
+      "sha256": "7178899112169051d0efc360e11e498fc420dd445871edde570b5ae9fc640d61",
+      "size": 7103
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/resources/setup.md",
+      "sha256": "e34be828d06362b11a588e553fcbc721f18e8e7df55893c41a11dedbdc57446c",
+      "size": 5952
+    },
+    {
+      "path": ".agents/skills/oma-deepsec/resources/triage.md",
+      "sha256": "ee66335dea2d7d120c4fddaeeb436620785f23e6b016836ef271fe29a78724ca",
+      "size": 5635
+    },
+    {
+      "path": ".agents/skills/oma-design/SKILL.md",
+      "sha256": "bebf85ff001064ec0397f67c94c8aabab612467fcba0de4504dc509489352be5",
+      "size": 11947
+    },
+    {
+      "path": ".agents/skills/oma-design/examples/design-context-example.md",
+      "sha256": "81232e21d8c3ff5bdae50cd0b3ec32fbb389e9d91ad63f098f9421a5232c3464",
+      "size": 3039
+    },
+    {
+      "path": ".agents/skills/oma-design/examples/landing-page-prompt.md",
+      "sha256": "5798139fab0374c18eca49fec6e8d054b66c0634e99fb65b89f84e2d4eb734eb",
+      "size": 4864
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/accessibility.md",
+      "sha256": "489ac2f118299c012257d582e0730b322e8da7200274cfbf8096c09fdb6d2a50",
+      "size": 4504
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/color-and-contrast.md",
+      "sha256": "f08e8c3eb118f6666bd6326127eab95ccf4ef5b9848c7521a422a75935796869",
+      "size": 3802
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/component-patterns.md",
+      "sha256": "67fb97ce9af30de0fb4bb9994d8ef089d99630c5f399e9a6109eafc33b28cd25",
+      "size": 5848
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/motion-design.md",
+      "sha256": "160da778a6721182d6e9ebbe38b4a0f098ca6409f14d41b7da9631eb7cea0f08",
+      "size": 8104
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/responsive-design.md",
+      "sha256": "fe9ffe65c11167f7213838c661e82439e87dda1b73e57ec43843a6ad6befbab4",
+      "size": 3701
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/shader-and-3d.md",
+      "sha256": "a7021143882a1065e6cca72d73fb1c661737712fb0d90f02e528eab1739201b4",
+      "size": 5103
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/spatial-design.md",
+      "sha256": "85fed485f09137f24dd79351eb1b4feb910595ec6fde40af5e43e80fff27803b",
+      "size": 2823
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/typography.md",
+      "sha256": "a49a2f92c2e16317398411c2814f3af3cbd691b10863d6a10d3d837cd9edf123",
+      "size": 2695
+    },
+    {
+      "path": ".agents/skills/oma-design/reference/visual-hierarchy.md",
+      "sha256": "3e0a96f5157b1e0f19e877f25d799a981c77a98c205592f70c4b17cda28b0528",
+      "size": 9881
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/anti-patterns.md",
+      "sha256": "eca06dc6e3398ff2198abddfb8a35c0df59805c63024b966b7f7d441397487ad",
+      "size": 4141
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/checklist.md",
+      "sha256": "542a9ac09711e35657e1c7b7bdaddc65af60a574f0923c32eae157a6f3abfd88",
+      "size": 3003
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/design-md-spec.md",
+      "sha256": "a5a99f974aec6d695140e8040699049cf1524de4526ec4eba57fd1ae1715b527",
+      "size": 8532
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/design-tokens.md",
+      "sha256": "482be4161c85b09d153537feb7882c425bcff7932cf7addca0ad1f7b62af105b",
+      "size": 4000
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/error-playbook.md",
+      "sha256": "a7e2367cdbdd75eca9d810844c5546a0c8c1d6b2016251436d1b328aa4e0ffd9",
+      "size": 4008
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/execution-protocol.md",
+      "sha256": "fb9e1c875399180c78e15ed2c7cecdf96ee7782ea0a14848279658442b2d6aa2",
+      "size": 9456
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/getdesign-fetcher.md",
+      "sha256": "c77e101158a9f9f8a4e3c92c76107400deaa616949bb92df3a5d4ef09810a66a",
+      "size": 13491
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/prompt-enhancement.md",
+      "sha256": "dc42f159999acd34d33209b2f45df24d7df59c7d988580614ad9d588037e7170",
+      "size": 4548
+    },
+    {
+      "path": ".agents/skills/oma-design/resources/stitch-integration.md",
+      "sha256": "e01874e55d631531063f202c4e7cc02aad7feb92798dd9ed50c4c3fcb8e1e2b4",
+      "size": 3883
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/SKILL.md",
+      "sha256": "1629bb83b1d566e822bf92c2c08b9e38e5feef43fb0cd583a1bd75326b648084",
+      "size": 12462
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/resources/api-workflows.md",
+      "sha256": "f4e5a077e6b0190b0c1852323fc421ae48e78297dded29749700df02ad1d9eae",
+      "size": 1135
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/resources/database-patterns.md",
+      "sha256": "57989ebc5f2ffe1d63437a0f21b79319d841d142766377d0022e021a63d5930b",
+      "size": 2332
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/resources/i18n-patterns.md",
+      "sha256": "3ddc1bfd11428a33be4363e16524130976e4dd93f46ce9115e1aa32a97e08663",
+      "size": 1198
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/resources/release-coordination.md",
+      "sha256": "afa76fb35cacb750eb5b03e09eb56db44cc44b4a73a6045aeacd1f1867f15df5",
+      "size": 5632
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/resources/troubleshooting.md",
+      "sha256": "cfcbca5b977b9dadde9dd67cd720f3c6ccbacfbf9a73e944401ac346e2d29b72",
+      "size": 1008
+    },
+    {
+      "path": ".agents/skills/oma-dev-workflow/resources/validation-pipeline.md",
+      "sha256": "4d2b5a4d9e0f7c9bcaf000048490bb52c255545cb86de789c391f915c52054d1",
+      "size": 7761
+    },
+    {
+      "path": ".agents/skills/oma-docs/SKILL.md",
+      "sha256": "09c1919aef284acb523cf430f4ca1111e3a586ef6ffbe0babdfa53c581efd018",
+      "size": 14654
+    },
+    {
+      "path": ".agents/skills/oma-frontend/SKILL.md",
+      "sha256": "a4efded52b27cf392119a6643bc3eaca17dd25f36da5a251ce6660d83c20225f",
+      "size": 10207
+    },
+    {
+      "path": ".agents/skills/oma-frontend/resources/checklist.md",
+      "sha256": "f065a2e03eac45df2d8f1eee0b483f7813bb12ce0e5c5db05da3c1191082888d",
+      "size": 4330
+    },
+    {
+      "path": ".agents/skills/oma-frontend/resources/error-playbook.md",
+      "sha256": "ab3d4f350e9e952c670c38adf3257bfd35cc7b9b2f9bd37afbf9ef8629418b7b",
+      "size": 4695
+    },
+    {
+      "path": ".agents/skills/oma-frontend/resources/execution-protocol.md",
+      "sha256": "6fac2fe0a4c2432bdb13a1764142b4e9d4aeb3ea0bb6073826102d55a9d5a3ba",
+      "size": 2323
+    },
+    {
+      "path": ".agents/skills/oma-frontend/resources/snippets.md",
+      "sha256": "0fd2ddbb6947e7e106af49b29d93bfb37b70bf45fbda7d727106f6d5fd38b2a4",
+      "size": 9457
+    },
+    {
+      "path": ".agents/skills/oma-frontend/resources/tailwind-rules.md",
+      "sha256": "54a5004f8ecbcbab3805e275ab6d2e81ba1f99963a8ae2c3c8aca87a1de33d78",
+      "size": 2719
+    },
+    {
+      "path": ".agents/skills/oma-frontend/resources/tech-stack.md",
+      "sha256": "81f8f9b2f13dbcf70d4f585ef95f3f6e7a057c2a4f225651af7547087e7f2be0",
+      "size": 1143
+    },
+    {
+      "path": ".agents/skills/oma-hwp/SKILL.md",
+      "sha256": "6c33894b863ca90e9a144aaa4116347051d526a12bb0f07cfd16a712a53cf759",
+      "size": 7705
+    },
+    {
+      "path": ".agents/skills/oma-hwp/config/hwp-config.yaml",
+      "sha256": "148274b09a8d97f8743bc6d9bd689e96a3fee1e3413319114784ddd2cdd488e9",
+      "size": 865
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/bun.lock",
+      "sha256": "42ff5eed21e6b7e38b03679b70986f3064ab600768cf5904592901d1dd43cb08",
+      "size": 1401
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/execution-protocol.md",
+      "sha256": "5995c2517314ba99e84ecbc7295b82512def32636bfff394fdaa44b12fe9386d",
+      "size": 5189
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/flatten-tables.ts",
+      "sha256": "c5b3308cc45e08eac663000984d6c2bd455bce1e702b561c30339b7f928e99b4",
+      "size": 2445
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/package.json",
+      "sha256": "e5cac60536a38c7fab13fbe4cd74ea7d6b98d23647e9ed7f3a744f4db3649c5f",
+      "size": 252
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/troubleshooting.md",
+      "sha256": "f7cd2d4107be31778d6eb3ad38a0f20ac3921ed26b4dbbee400e30ab9dccf195",
+      "size": 3704
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/tsconfig.json",
+      "sha256": "4894abcb137db941b7eacbec90acc6e21d2f82eae4d7332730fd094d9a1cf983",
+      "size": 185
+    },
+    {
+      "path": ".agents/skills/oma-hwp/resources/turndown-plugin-gfm.d.ts",
+      "sha256": "9cfd4a417d25e778ffeb4619c769e0a6e261970dc4a719330b18069552d35b55",
+      "size": 444
+    },
+    {
+      "path": ".agents/skills/oma-image/SKILL.md",
+      "sha256": "93c533af04545f5128c12e7f4e17ee317cf4489a1d64ec82421dc457bb4c5940",
+      "size": 15183
+    },
+    {
+      "path": ".agents/skills/oma-image/config/image-config.yaml",
+      "sha256": "87c9369b0d191e7a8b5c2f3359bf7b828266d9f078055961b45a1dd4362f5b87",
+      "size": 1088
+    },
+    {
+      "path": ".agents/skills/oma-image/resources/checklist.md",
+      "sha256": "580718381291459ea5d42a5ebcbb9fb0c37d90931a60c122bbf31fc6b2aafe43",
+      "size": 973
+    },
+    {
+      "path": ".agents/skills/oma-image/resources/execution-protocol.md",
+      "sha256": "0030b8e76002e9d666f776bc91f6b9da377df720b7b0825e43f6f20c992b86dd",
+      "size": 6121
+    },
+    {
+      "path": ".agents/skills/oma-image/resources/prompt-tips.md",
+      "sha256": "ac52146277cc861021f2250db31c3c6f1096cbeac1a7647e18efea03cc4f8a2d",
+      "size": 4606
+    },
+    {
+      "path": ".agents/skills/oma-image/resources/vendor-matrix.md",
+      "sha256": "00fccbe8778cdb211c7df5d6af00d6a66d98ef4c0dd1dc532a0cc04ec0aa1a23",
+      "size": 5109
+    },
+    {
+      "path": ".agents/skills/oma-market/SKILL.md",
+      "sha256": "2fe904974d0fbc2ecba086f5e68f5e2a7379139c2c59029515939e5fbeafd6a3",
+      "size": 10625
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/checklist.md",
+      "sha256": "f5be97e6efa4667bbcea66aae707d7241b222ba0295c016471ed4d216ce1238b",
+      "size": 1247
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/error-playbook.md",
+      "sha256": "e6805fa49423b6f24196b7da82ccd53ffe2827748562ace8c7ee5afc5b0c89c8",
+      "size": 2312
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/examples.md",
+      "sha256": "d7dec08cdd1146b2858b353898e3a601e76747747ae248eca80cca9a1859c7f8",
+      "size": 9519
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/execution-protocol.md",
+      "sha256": "7d1993a28450dab9163765fd40d89c9b5c1e4c5b4a64209fcc1d10f141d4b5e4",
+      "size": 4132
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/frameworks/pestel.md",
+      "sha256": "1e2725b8c2b0262f679da19b20901f9d849e6ecf39e46d0bdf98298579be4552",
+      "size": 2928
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/frameworks/porters-5f.md",
+      "sha256": "7bb1611284369446c48ce030b7b7d2799d69695da08e19ee1d200fade2959533",
+      "size": 2925
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/frameworks/swot.md",
+      "sha256": "3939bbdb5e14d90e7f26b23d62ac753967d1059ef107662d4c30cbe8dd80a3ec",
+      "size": 2510
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/intent-rules.md",
+      "sha256": "5dc0d6caa41f719da1df065bf3066e9edba6a2eb472e8427abe3ac5f2bb38553",
+      "size": 2416
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/operator-packs/competitor.md",
+      "sha256": "a0bdf35903eb8f2f72f8162a3bed7f64cf5facf07b170e13b60d4f7c31d082c5",
+      "size": 1287
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/operator-packs/discovery.md",
+      "sha256": "8e1e8b64518dbc95cc199d8f5212d58111a6709d5e1bcb3882fe0669eaf37577",
+      "size": 1248
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/operator-packs/pain.md",
+      "sha256": "b538faca1f64b423e03d3ab2bcc4b6ecba5cbed80f8fdbabccec3e235f696741",
+      "size": 1476
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/operator-packs/positive.md",
+      "sha256": "076dc92dcc5c908b6b019a8f5be2148bf8279ec218db1fe3fa878e8f67ad57a2",
+      "size": 1252
+    },
+    {
+      "path": ".agents/skills/oma-market/resources/output-laws.md",
+      "sha256": "c983bf6825ce6f034d261d11c3623f72a1f52e667d86088009790089efca0c75",
+      "size": 5508
+    },
+    {
+      "path": ".agents/skills/oma-mobile/SKILL.md",
+      "sha256": "830eb2a94d14f2fcab7b4817eb0a6a98db31de5920f5ccf1e907685d888ce61f",
+      "size": 7256
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/checklist.md",
+      "sha256": "8f0df05fc61ff6e382462aeaf7736e0efd32a95838cde2902e2ab64fd8a21125",
+      "size": 2227
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/error-playbook.md",
+      "sha256": "4a303566faad7f14b960fcce84c2ae6afb7df8062cb20ece8707a9a82e5ced08",
+      "size": 8401
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/examples.md",
+      "sha256": "b418baf6092078674bdf7f17a72aa386ff5273647506c8ba7df5c258720378a7",
+      "size": 4804
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/execution-protocol.md",
+      "sha256": "70df89c395f14448047c5934b4d2d8f3a378cce28e9542209d8f075e49731957",
+      "size": 2684
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/screen-template.dart",
+      "sha256": "5758c31e5d51ddd1f6b12e5ce22af535f01aa9b0074c2f476ef3566a766f8e9f",
+      "size": 7849
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/screen-template.swift",
+      "sha256": "78e156f49316a664bb7b54eb8ba883c5ae91bd8391417417f67c00ad0c22ab73",
+      "size": 6923
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/snippets.md",
+      "sha256": "ef323a2604844dc467f2589282229f5c11ff0489aee7639a3112043d1db40c35",
+      "size": 5516
+    },
+    {
+      "path": ".agents/skills/oma-mobile/resources/tech-stack.md",
+      "sha256": "bd2a3e93e137f6d290c4cb5c8b40f5f97fbde480f4ea6063d1d4ca321f88f9f7",
+      "size": 2354
+    },
+    {
+      "path": ".agents/skills/oma-mobile/variants/README.md",
+      "sha256": "9271ec08c46e4682fc3c7d36cdd8013ef6892d07f7b3f751a44ce24f44edac66",
+      "size": 817
+    },
+    {
+      "path": ".agents/skills/oma-mobile/variants/stack.schema.json",
+      "sha256": "f646fbaee2727633c25124b10a43e7da112f7fe4afb35bd83edbb97e9dd4e632",
+      "size": 1544
+    },
+    {
+      "path": ".agents/skills/oma-mobile/variants/swift-ios/api-template.swift",
+      "sha256": "8d7774ff98026f32235ab71b231f112ea2e2e3108bc6fa1f032f9255d8b27b20",
+      "size": 4197
+    },
+    {
+      "path": ".agents/skills/oma-mobile/variants/swift-ios/snippets.md",
+      "sha256": "e9d77ec856eb858b08f297b1704cdfb2c4e8d81b39ee198aa3af821e6058a63c",
+      "size": 11461
+    },
+    {
+      "path": ".agents/skills/oma-mobile/variants/swift-ios/stack.yaml",
+      "sha256": "87c2d1e8da9b07349b82b91ccbbf7a0848a688b4ce4ed4564b748177a5fe489e",
+      "size": 430
+    },
+    {
+      "path": ".agents/skills/oma-mobile/variants/swift-ios/tech-stack.md",
+      "sha256": "5f3ce2f377e2f8fa36b6156fef6c339396d0d24f55d818d8d168ff1c0c94e18d",
+      "size": 4727
+    },
+    {
+      "path": ".agents/skills/oma-observability/SKILL.md",
+      "sha256": "c39f5421b3ae5ee52f00f3900a4e4e0ae1da3b5b74823d9327fdeea3f7634d32",
+      "size": 19046
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/anti-patterns.md",
+      "sha256": "2e6975f37327de029fcc479527e29b49c1878acec30aa1222c1493159ce9a297",
+      "size": 46754
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/boundaries/cross-application.md",
+      "sha256": "81f61d456c91597eef66fd475299af3623f343b68c2be6c27b2f773d377ccc06",
+      "size": 20010
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/boundaries/multi-tenant.md",
+      "sha256": "6e5088ba186f8434e55ed7463de747c24e9fc99e7ab8497d0eb5a3e26dffad9f",
+      "size": 18334
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/boundaries/release.md",
+      "sha256": "7df798a66844d808be533e51bcd424bb94929715ea26fa32e532c0fe5eb51058",
+      "size": 12718
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/boundaries/slo.md",
+      "sha256": "2dbbc518f09910e0ae1764432bae42920ae123b6f6b98b29d04492239993f05a",
+      "size": 6607
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/checklist.md",
+      "sha256": "c850c90c9e63f332dab0e616427cfb7f2dca5ada22ff6c0ae02239b1f125274c",
+      "size": 15097
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/examples.md",
+      "sha256": "326e236fb4b4cf40f6b80a30dde5b7e5fda12d9dc612e80d2f826c46549b41cb",
+      "size": 16039
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/execution-protocol.md",
+      "sha256": "c74e88a527f177d7bfaec00bdc8d20c1ae77f205a6bf7be1e833a1679e3ed17d",
+      "size": 9172
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/incident-forensics.md",
+      "sha256": "578cdc1a1988095ad2081d25b1b47d7d1f914853189874ad9b790dab52b969ce",
+      "size": 23318
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/intent-rules.md",
+      "sha256": "773131b7c7b3ed83554e0f29675a46127dd20b29b609d2fe3b5df0057373d05d",
+      "size": 12058
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/L3-network.md",
+      "sha256": "e3b99ce13d7d4a864b6b1adb7f73b383515f2454f406a56e70e3fd8152fc467d",
+      "size": 18018
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/L4-transport.md",
+      "sha256": "2c143a327e409109a9d81b1b2b0457f1866f014f8222810b9a405ce1d1aab0bd",
+      "size": 14944
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/L7-application/crash-analytics.md",
+      "sha256": "31499276222deccfdc5d18943b0b64af28798b82439ddb9e378fc885c226c1ee",
+      "size": 18022
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/L7-application/mobile-rum.md",
+      "sha256": "4209080d41e00a36821a442777fbccd70fa5bbb8d45fadc1f86f9961d34bd87f",
+      "size": 16209
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/L7-application/waf.md",
+      "sha256": "f6ec57cb78b565190321928684c62c232d52a37e869612f0bbd36e1053199ee2",
+      "size": 17044
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/L7-application/web-rum.md",
+      "sha256": "72770a3365978753d423b46b1ec2abc553183b619621349095ec1c840cc4395b",
+      "size": 17787
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/layers/mesh.md",
+      "sha256": "18291ecb15b3aff4a97669798f50dd24bdfbc383ea6e9409f9a28024af485e50",
+      "size": 20322
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/matrix.md",
+      "sha256": "47fe128e8fdec189484b7e746ead9e6b7463c3cd61d848566c604ba66ab4f5d2",
+      "size": 21539
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/meta-observability.md",
+      "sha256": "3e985350de4259205db8ac77980ae8b92c1e35d0f36e4700d29f109e20f277fa",
+      "size": 24008
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/observability-as-code.md",
+      "sha256": "2cc51e0b0fea280f9cd7137add0ec94e5334479b0727ee29163669ec00dc30b9",
+      "size": 22352
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/audit.md",
+      "sha256": "86fb26f41b41ed06ec38344737bc099d4121233a41f48afce7e82abf5aba84b2",
+      "size": 14260
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/cost.md",
+      "sha256": "08b517089ac7aaaaa6c979c28980a007652cb3d252c93ad9262185b8695bc4ca",
+      "size": 17407
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/logs.md",
+      "sha256": "a3c8b3f759784f5dee733c9e767940efd92b867b072f79facf2418b5cc4313d0",
+      "size": 10431
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/metrics.md",
+      "sha256": "28ac2bc830aa96f4e6fbb3472535ee9cdc26236fe0acfdaa1b81a0005ea6bbd3",
+      "size": 20040
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/privacy.md",
+      "sha256": "4eee049c73fb253c4bf6476cbd813e58c77e034a6b08d321fcc27767afc031ca",
+      "size": 17914
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/profiles.md",
+      "sha256": "1ca60c60e4641d1f1b4bc479708460f8a1f32cf33f632e877333b4cb32cad04c",
+      "size": 15504
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/signals/traces.md",
+      "sha256": "8934bb5a051717df88dc8b55cbdec76947b0e874ac539e0bc874b2509ffd2215",
+      "size": 19321
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/standards.md",
+      "sha256": "6a316ba1ca4ec5155aeec2ef7baf87d9ac939c51ef475101da9c8993382154cd",
+      "size": 12622
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/transport/collector-topology.md",
+      "sha256": "29d62873c0c6a45ea952af19f8dea9e4725e68a7fcd4b0ee3266f4117aa4dac3",
+      "size": 12144
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/transport/otlp-grpc-vs-http.md",
+      "sha256": "8dcbb2fd7c757a052b5eab74794d08ab99003a78093f4dc923e7fdbef5c1ebe9",
+      "size": 7807
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/transport/sampling-recipes.md",
+      "sha256": "4c58290ea8c17ebc990139ed526f14c33ced69ffac5d094fcdeb4f0f6297b553",
+      "size": 11302
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/transport/udp-statsd-mtu.md",
+      "sha256": "818ade626678c2d7598333ab274f9175361608ef235c74e8b2e090ad70fb36d3",
+      "size": 6425
+    },
+    {
+      "path": ".agents/skills/oma-observability/resources/vendor-categories.md",
+      "sha256": "7cc206e3c8c9528ecd5c9193813f4764165f9d0cd266b4d670218bb25e8c6619",
+      "size": 17945
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/SKILL.md",
+      "sha256": "d895e0b036958fd6c7b3aa70f916b63313ec1d6af4d56fadffd7506f3d2248c1",
+      "size": 13833
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/config/cli-config.yaml",
+      "sha256": "8a3d0cc2bb999878740784d6c9828d46fafebd354665e6c06fc166b8ae645d6a",
+      "size": 3091
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/resources/memory-schema.md",
+      "sha256": "ac270fd907ccd72e4dd219c700ff8de66d9b9741ca2bc4f273dc5e56117282db",
+      "size": 6127
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/resources/subagent-prompt-template.md",
+      "sha256": "57736518d72b1f8e46c897b0c7c9040826bc0efc71875a7dff752d840a99851b",
+      "size": 3853
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/scripts/parallel-run.sh",
+      "sha256": "ff82af32a7aedf941ea6df4bc26e9f64b286a9747ee9c525977fbe30c1e1e6db",
+      "size": 231
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/scripts/spawn-agent.sh",
+      "sha256": "e8201f8fe87ac4265935f2f03afb902e913db86ef497e66928d240a5ff8e7078",
+      "size": 172
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/scripts/verify.sh",
+      "sha256": "47355b205af68950ac43b05c82b05956d8a819328abb40072af4de0c58dffeca",
+      "size": 197
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/templates/backend-task.md",
+      "sha256": "41ea2b57cb106d60018f775c0a31dc32637f19beebfc1814edd988a9ac55e25b",
+      "size": 453
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/templates/debug-task.md",
+      "sha256": "752c4de3badb5474d46b03a62ec2ee48332ff10f909935375696928112b5347c",
+      "size": 339
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/templates/frontend-task.md",
+      "sha256": "3e1c86f632d682712a3687ca96ceeb246dc75df35d48ce74e2ff672a26e3c832",
+      "size": 443
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/templates/mobile-task.md",
+      "sha256": "ceaad26632ebd577cff324d048c8fff9cbb134481c07a5d2785165da74bda017",
+      "size": 449
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/templates/qa-task.md",
+      "sha256": "26037c9ba0514b2eb8e3f10e9ab9b5d0036feb359fd6ff9a2903a35318ee85e0",
+      "size": 441
+    },
+    {
+      "path": ".agents/skills/oma-orchestrator/templates/tasks-example.yaml",
+      "sha256": "0d067f27fae2992d7b406c820f1aaf26f37ddb5cebf6fa0d780bf0036ab74736",
+      "size": 418
+    },
+    {
+      "path": ".agents/skills/oma-pdf/SKILL.md",
+      "sha256": "0b8f50399b81804472efa4d7554dbfed3c810a29cc88afe985e44f3a6cc7c9d0",
+      "size": 7416
+    },
+    {
+      "path": ".agents/skills/oma-pdf/config/pdf-config.yaml",
+      "sha256": "368b86c8943dff721c80d258ee8b70736dd35051595075c8bf0d66c352ebdd97",
+      "size": 666
+    },
+    {
+      "path": ".agents/skills/oma-pdf/resources/execution-protocol.md",
+      "sha256": "9fb924cc7fe378ecf51a2c7ae428f6b298a391cb11fd56ee011893937132410c",
+      "size": 2718
+    },
+    {
+      "path": ".agents/skills/oma-pm/SKILL.md",
+      "sha256": "d44137a44f97c7db68ef16936cc7a51c5c1fd415d6a0c8abb4deecede61050f9",
+      "size": 7032
+    },
+    {
+      "path": ".agents/skills/oma-pm/resources/error-playbook.md",
+      "sha256": "727cb0052668bc543492a33dc2f736c2568daecedb566ed0d07482b0f25403a1",
+      "size": 2495
+    },
+    {
+      "path": ".agents/skills/oma-pm/resources/examples.md",
+      "sha256": "75e393597f53d65505ed60ceaab30ca1c16dd9ddbdec47a2344b0d1448db0fa7",
+      "size": 3917
+    },
+    {
+      "path": ".agents/skills/oma-pm/resources/execution-protocol.md",
+      "sha256": "4efc734850ffee3f41741a815593e2170889f7882605796ccd3a6f3948212e2b",
+      "size": 3072
+    },
+    {
+      "path": ".agents/skills/oma-pm/resources/iso-planning.md",
+      "sha256": "34ec1f816269e30be6bed622a3d6baf054380bc95cb6102b2bc9a31319690f9e",
+      "size": 2547
+    },
+    {
+      "path": ".agents/skills/oma-pm/resources/plan-phase-protocol.md",
+      "sha256": "94f3ac117ab56b1575c825be252a6bf7dd7342476f80b12d6e9f1673df851a51",
+      "size": 1329
+    },
+    {
+      "path": ".agents/skills/oma-pm/resources/task-template.json",
+      "sha256": "c7d29e54399610e1402eba0bba0c95324bad41a8f4f7ba0049a209023522cd8b",
+      "size": 1106
+    },
+    {
+      "path": ".agents/skills/oma-qa/SKILL.md",
+      "sha256": "0ef3310b8d5a2173baf47bcc45b9b06251310dd283c6aa90d7390421fcc0e0f5",
+      "size": 6583
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/checklist.md",
+      "sha256": "e7c2a6f662981a3eff811cf04dd7d52f5186885476bbb48e4bf1ebebb5bbdfcc",
+      "size": 10764
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/error-playbook.md",
+      "sha256": "c1ad57ac80642945f1862942c71549f4ff86d8f28dfd8ccaa28afacd6b8ebe01",
+      "size": 3305
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/examples.md",
+      "sha256": "60c5a96f78e7b7242cc3f1ec8ae33479310151664512ef248098ac3b3ae1b0fe",
+      "size": 3480
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/execution-protocol.md",
+      "sha256": "974262ffac5ee81771e916174ec2301652b57ac8c741f945594d6441ab5a2133",
+      "size": 8419
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/iso-quality.md",
+      "sha256": "967e9a89b79c62eaf0385288eab847702ea96662f7f5f012a565436c96b20696",
+      "size": 2314
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/self-check.md",
+      "sha256": "45d111865a25d686bb6fe13db59118b89c498b33448d94dfb0853266bb0f888c",
+      "size": 1203
+    },
+    {
+      "path": ".agents/skills/oma-qa/resources/verify-ship-protocol.md",
+      "sha256": "cc2ddb199528dc870c8dbc47dd3c5c9680cc16bcb39724f440cb04602a0486a6",
+      "size": 2346
+    },
+    {
+      "path": ".agents/skills/oma-recap/SKILL.md",
+      "sha256": "a7b0c5007a50d0f8deff97f3d865d72bcba6907f7d74df61e23c68d4753e3805",
+      "size": 10549
+    },
+    {
+      "path": ".agents/skills/oma-scholar/SKILL.md",
+      "sha256": "ec8322f012e2a889ae375668833c9f28e31914d62d755cb0eff3345bd53f0f9f",
+      "size": 13544
+    },
+    {
+      "path": ".agents/skills/oma-scholar/config/scholar-config.yaml",
+      "sha256": "9de6ace0187cc279e2628853da50400bd4de55e51d5f80537b633871926f9d91",
+      "size": 1897
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/api-endpoints.md",
+      "sha256": "299d791c60f798f38cb20834539c53766b65ca35eae405abc730f3736a144cc2",
+      "size": 4777
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/checklist.md",
+      "sha256": "308212d993d8104c6b9811d1163d687024eed0599545d11dc2308af56217ebfe",
+      "size": 3643
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/execution-protocol.md",
+      "sha256": "f1bf93529ba7f780f3e51ea02755fa45ff209c4d1e8812f19aaebf6d8e61f39e",
+      "size": 7973
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/fallback-providers.md",
+      "sha256": "1829537d247743a60bbac0bfb842511ef3e2b5b9c2729583aab93efa4f18eca0",
+      "size": 4859
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/setup-openalex.md",
+      "sha256": "be9c8a32790096f62dcb0347971ee31e94a3772a712c07d4b6d28f164492c38c",
+      "size": 2564
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/sidecar-spec.md",
+      "sha256": "6dc71237c39bde2fd83bd615a743b5f449de4bc51f70c78f9821d803ffbdb84b",
+      "size": 10039
+    },
+    {
+      "path": ".agents/skills/oma-scholar/resources/upstream-spec-cache.md",
+      "sha256": "1bffcc0cf9b84b33a8acb6b5fc57882e88fefa202c8e4ca30a428f5e49aa85d9",
+      "size": 8386
+    },
+    {
+      "path": ".agents/skills/oma-scm/SKILL.md",
+      "sha256": "7d78c87a33e4f4cd9caf5a5beb90fec33bee5aa765c9f6b894077acc5a6aaf84",
+      "size": 13286
+    },
+    {
+      "path": ".agents/skills/oma-scm/config/cm-config.yaml",
+      "sha256": "ca5ba8460dd2815710e8351f124c43682e1bb0bc614371b928c287c9a6a35922",
+      "size": 1136
+    },
+    {
+      "path": ".agents/skills/oma-scm/config/commit-config.yaml",
+      "sha256": "a6443cb90e82b3beffe316c2331643a526bbc2a59f330e3f90added684a27e94",
+      "size": 880
+    },
+    {
+      "path": ".agents/skills/oma-scm/resources/codeowners-playbook.md",
+      "sha256": "91df3aec5f2a51289e8cb9121587e47ef57b1d1a58529a71850d0647c99db6ee",
+      "size": 1230
+    },
+    {
+      "path": ".agents/skills/oma-scm/resources/conventional-commits.md",
+      "sha256": "e10fc2f690d5c05bbe2c52b4d9fa5552e37727191e12a706ee9abd72088b9134",
+      "size": 3938
+    },
+    {
+      "path": ".agents/skills/oma-scm/resources/onboarding-risk-signals.md",
+      "sha256": "7391085e68f9fe46e7ca8cf1ab4fa68afbff6675ca9d50b292f97151c66fabac",
+      "size": 2067
+    },
+    {
+      "path": ".agents/skills/oma-search/SKILL.md",
+      "sha256": "7c74416e70714d239f113646e7fc39b84e66cf7eaf3a14b10d2cb5ac95e6f180",
+      "size": 7808
+    },
+    {
+      "path": ".agents/skills/oma-search/resources/checklist.md",
+      "sha256": "8e46809060a688bf643cfe1ef72f8aa675bc25682e66a04754d3ae714c34ab34",
+      "size": 1543
+    },
+    {
+      "path": ".agents/skills/oma-search/resources/error-playbook.md",
+      "sha256": "2f20e946716dac2ffb163235386953d5d521b146e9020971582c799a3f9e6a3e",
+      "size": 4900
+    },
+    {
+      "path": ".agents/skills/oma-search/resources/examples.md",
+      "sha256": "99d0ccd23b4c5a8590e8e2db1667baf2bf56947141342b99f9135c0ebda27702",
+      "size": 4317
+    },
+    {
+      "path": ".agents/skills/oma-search/resources/execution-protocol.md",
+      "sha256": "d9ab93c1ba02cd4f348baa681bfc97643af223aafc7bd188cd94f4f84391e7e6",
+      "size": 4538
+    },
+    {
+      "path": ".agents/skills/oma-search/resources/intent-rules.md",
+      "sha256": "0805e67e065d65b94e43217bd5a3c401247494e62152dbb39f6b988818070ed4",
+      "size": 2773
+    },
+    {
+      "path": ".agents/skills/oma-search/resources/trust-registry.md",
+      "sha256": "1ad6f545c3d19d14d7a1f77fbd0cd41000a81b2e6869fa2619c1d36974b72c78",
+      "size": 4473
+    },
+    {
+      "path": ".agents/skills/oma-skill-creator/SKILL.md",
+      "sha256": "3fe30207669a681fe4a965b3eac02c3a4d1bf080988444dc8b7729be2e6aa31f",
+      "size": 10079
+    },
+    {
+      "path": ".agents/skills/oma-skill-creator/resources/ssl-lite-template.md",
+      "sha256": "88fe93c03ce11338b2c0c4d14c1c973e78bc0dd408dbb285752a8a44bbc181e8",
+      "size": 4999
+    },
+    {
+      "path": ".agents/skills/oma-skill-creator/resources/validation-checklist.md",
+      "sha256": "77a5be4066b6e21787e35cbdf8b278522c84e17e305a6a330c5616e82d04796b",
+      "size": 3027
+    },
+    {
+      "path": ".agents/skills/oma-slide/SKILL.md",
+      "sha256": "8a2e973361cc5822b5d63a693b7b63876072413c658d6c4896b110873f3606b5",
+      "size": 15598
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/animation-patterns.md",
+      "sha256": "398debeb67d9a53e98a0adf8c0f64e7d9ec8a183c2330d5134e80b92a785ac5f",
+      "size": 8614
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/assets/deck-stage.js",
+      "sha256": "bcfd782c7e7c83996cc32b674100cab25bcc0b377b4979d0c054105f803d4c96",
+      "size": 14849
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/assets/viewport-base.css",
+      "sha256": "13c079761a9be43c3ab176d95e3c347fb657aad075121f6d43a20240be0eac6f",
+      "size": 9019
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/canva-integration.md",
+      "sha256": "e0a86e4a9d0d1d135b1bc40117ac586c6206198a1f8fcb0dd32506fd1803130a",
+      "size": 11364
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/design-doctrine.md",
+      "sha256": "c6fee4b66b2b2dbbeb92d458e291dfd4242d352ef6b3862990c52647ca0e27a9",
+      "size": 11391
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/fixed-stage.md",
+      "sha256": "40b6521164160f6a291b547883bf3316a4ef5da90c223798421fe765c899c2d6",
+      "size": 8384
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/generation-protocol.md",
+      "sha256": "c6b2223cb40a108c0a2b3b357f75227a78644fe9c452417da1f118010896b380",
+      "size": 16630
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/selection-index.json",
+      "sha256": "9325a284b8e61f62f4943c1a6882789a43e7fbcf902737492277c0066ff92a8c",
+      "size": 25877
+    },
+    {
+      "path": ".agents/skills/oma-slide/resources/style-presets.md",
+      "sha256": "de4d0cf647856bd328720890f6d2a7693a382d557b0e805e8db4d7e5704a2ae6",
+      "size": 15822
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/SKILL.md",
+      "sha256": "712703c952b4ad95f40a5a49796774afe5fee237c4f8ffdde85808642cb79749",
+      "size": 11452
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/checklist.md",
+      "sha256": "a9087e4fa26cff36012c113fc0f5b93d8cc7dd6cec217afcd1cf334a59f824fc",
+      "size": 2189
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/cost-optimization.md",
+      "sha256": "c923dcf10b373a7eefd2ff788b5010f1ba23713e666473625d3717222a869b70",
+      "size": 12742
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/error-playbook.md",
+      "sha256": "cb900cd1651de716f5d29aaa902e6c413467da11ab646ff99d02f6433fb6894c",
+      "size": 2280
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/examples.md",
+      "sha256": "50fd4ec597b394a8fbe39ce60fa8f5666c31d914e799746baf28a59860760860",
+      "size": 1537
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/execution-protocol.md",
+      "sha256": "dd78d2c8da8ecd2b1a4df8c958dd4caf9aea44dab08eec969313072c1291fac1",
+      "size": 6315
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/iso-42001-infra.md",
+      "sha256": "7f8f35137b0bfc14e960ae7cb784ba64ee4371b34d4fb5e9ca6a31504dfd6a61",
+      "size": 6926
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/multi-cloud-examples.md",
+      "sha256": "6e9182810eab6ba0da796382aa61e359d7f242c1913259a5605d559851c59b2a",
+      "size": 5011
+    },
+    {
+      "path": ".agents/skills/oma-tf-infra/resources/policy-testing-examples.md",
+      "sha256": "f2663d0c990a31e9c7dc8c5419ef20f18151871d093b02b9523b00f13bf6ac73",
+      "size": 6029
+    },
+    {
+      "path": ".agents/skills/oma-translator/SKILL.md",
+      "sha256": "8beaa55a533f317c905f34d83bb36f7a0dbfe22c79f2aaa2c5d7830bf127563b",
+      "size": 31618
+    },
+    {
+      "path": ".agents/skills/oma-translator/resources/anti-ai-patterns.md",
+      "sha256": "0af22272b8b05d2e78c0886b955046326f4e8ac1e250e8b9df741092683541a8",
+      "size": 20713
+    },
+    {
+      "path": ".agents/skills/oma-translator/resources/translation-rubric.md",
+      "sha256": "52ea3404dbce6625848d125298b345b3e9d2254cc52096617de05ccd010ee2b9",
+      "size": 4080
+    },
+    {
+      "path": ".agents/skills/oma-video/SKILL.md",
+      "sha256": "01eefe3fb5262def4dc07ac459bd02fcc8f7ac130a564b538a6ce4b7e6d20136",
+      "size": 21289
+    },
+    {
+      "path": ".agents/skills/oma-video/config/video-config.yaml",
+      "sha256": "0fa5c1401b772eb8c7f5baaa0076425f8bc81cc871a93c6d21459c1fbbcbf284",
+      "size": 1114
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/checklist.md",
+      "sha256": "1d470b01bb187a138f4f23b6a4165f0d9cc5ebbb13cb0c143420890839bc1748",
+      "size": 1942
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/execution-protocol.md",
+      "sha256": "76a5a2511e8e9b74969992de810f49cacc1fdba59b56223ffbf270d64e339498",
+      "size": 7029
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/mpt/driver.py",
+      "sha256": "e02735d100ab2222e23c9a051164cb5129abaae5ee29c2999939496379970828",
+      "size": 12049
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/playwright/record.mjs",
+      "sha256": "86fd50c93aa7f08648fe606751204e296e6bd05a5e5e71356ffbc3ac1029ed51",
+      "size": 17728
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/prompt-tips.md",
+      "sha256": "718854b534106bb6f32de45f53027ffbedb07536297692cdec88678089ca9e04",
+      "size": 4100
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/.gitignore",
+      "sha256": "3378fd4b1c11a362ecf035c11bf6872af449b4cf60bcd32dc54d853fd2b9021c",
+      "size": 180
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/README.md",
+      "sha256": "6c3844b18ef04848cb1c55684a8cb31292d97cfdf48ff2bc56bbc13218ea7b13",
+      "size": 4498
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/package.json",
+      "sha256": "b5e92cac596c6c0cc5cc09359bb83524437c766ca98fd102e0a6d8eb09864033",
+      "size": 805
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/public/fonts/README.md",
+      "sha256": "a4078102b28ce113cbb6bc1ea83fe387f958080b2d3acc5b98ba091977f9799a",
+      "size": 1079
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/remotion.config.ts",
+      "sha256": "dd2f9d33883f4b2fc994de29716d9f30bfb4fdff09c30e666ce7b12f4a0f8f65",
+      "size": 473
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/Root.tsx",
+      "sha256": "6ae58046c6d351e998f483c52ee15f5850d356f8fa0acab85af542bfb75eadd4",
+      "size": 2431
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/components/Captions.tsx",
+      "sha256": "27ddafba7c49f4a8663f1cba4db5b9de806764012ebcec38fa0e7e880d0c6005",
+      "size": 3650
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/components/Scene.tsx",
+      "sha256": "419b8f6794494909ede1728930f83e6c672cbb23d76ecb077ded4a78fa6613db",
+      "size": 2570
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/components/VideoBase.tsx",
+      "sha256": "c5ee9a6cfbc37b0bb06a95d84815a86e042cff6e8fde51575d4fc8fe1fe7c994",
+      "size": 2281
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/compositions/Demo.tsx",
+      "sha256": "8275c0a3b9bf896bec0a5a151314ca24cc17f73679eaea089e434d08eec9c1e3",
+      "size": 566
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/compositions/Explainer.tsx",
+      "sha256": "6152947b81c1a1a25a8ef4446849b48c894b20ab13212b897de8e9e148eb6466",
+      "size": 423
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/compositions/Shorts.tsx",
+      "sha256": "d180955d8b7c2f6b29b4b78f813d823daaf1df6f5dc032b8fc42ee188b49f3ee",
+      "size": 430
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/index.ts",
+      "sha256": "a50f3a0df4346f846a0c365387eafb3418dc3340d5a718a3419ac5d3df96ae79",
+      "size": 266
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/load-fonts.ts",
+      "sha256": "da6cb47997122d4fb79d9669c4fc3f51b95f2ce3439b6b883f0d23c9348294b0",
+      "size": 2648
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/src/render-spec.ts",
+      "sha256": "24e16315a79f412e205dfeeeff909e1110b1add49d455e602c81f966444a3fb7",
+      "size": 3011
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/remotion/tsconfig.json",
+      "sha256": "23f169252dcf9fe3e036f258c7eafb19d3c806b57a10f6b84e87145fb99fac1b",
+      "size": 415
+    },
+    {
+      "path": ".agents/skills/oma-video/resources/vendor-matrix.md",
+      "sha256": "e4fac24f109c3f739e0a1b0fedf8c03176e9bb71806c93e1b7149e9fd471e97f",
+      "size": 5891
+    },
+    {
+      "path": ".agents/skills/oma-voice/SKILL.md",
+      "sha256": "a48636c92f0813d3cd22bb0c74d3b03b50b2ccbb455b4b2ec8b65ed41d23a200",
+      "size": 12240
+    },
+    {
+      "path": ".agents/skills/oma-voice/config/voice-config.yaml",
+      "sha256": "692c143bacf2f125e7708b0fac94a7a38ba630483029f870a485bad42e478912",
+      "size": 724
+    },
+    {
+      "path": ".agents/skills/oma-voice/resources/checklist.md",
+      "sha256": "772c992e68202769a5b6ca3c59e59cb800fa2d34d807898da48cbd3f6da57a6c",
+      "size": 1894
+    },
+    {
+      "path": ".agents/skills/oma-voice/resources/execution-protocol.md",
+      "sha256": "ddc8f2371fe747d61a8b1f5a10722a2ff5e01885610761c927f978103555bf9c",
+      "size": 6387
+    },
+    {
+      "path": ".agents/skills/oma-voice/resources/prompt-tips.md",
+      "sha256": "fd3e562c4bcb14e8000dccfa2b9a779bb54cdb838ca6b5cdfb8299e6cef884b8",
+      "size": 3060
+    },
+    {
+      "path": ".agents/skills/oma-voice/resources/voice-matrix.md",
+      "sha256": "edf4818cd4b3b9c73214341a399095037ab5563bbd442c23df8e49ed7036739a",
+      "size": 3452
+    },
+    {
+      "path": ".agents/workflows/architecture.md",
+      "sha256": "79508a7190664707bc9a8b442e23447450bb16bc44ecaf89a380925527f7aeb4",
+      "size": 4996
+    },
+    {
+      "path": ".agents/workflows/brainstorm.md",
+      "sha256": "9e547cd892623e0b559ed1440355500bde2315c747df2c581fc1608b943890c5",
+      "size": 6206
+    },
+    {
+      "path": ".agents/workflows/debug.md",
+      "sha256": "035d9c2fc44480d2317f60412c5560df698d2edc19f65252f2d3cae5ebf4877a",
+      "size": 4249
+    },
+    {
+      "path": ".agents/workflows/deepinit.md",
+      "sha256": "94b9fadbbeee61de5d0aa5ce3da1b402601b9f0e3a63dbe090fa926e23dd4107",
+      "size": 14330
+    },
+    {
+      "path": ".agents/workflows/deepsec.md",
+      "sha256": "4d7cd6b002dc5c33c811fcdd40f2ed5549b5f4bff758d2b2998f1b911c87ba00",
+      "size": 12535
+    },
+    {
+      "path": ".agents/workflows/design.md",
+      "sha256": "61daa4d718f8b6768440725c1c5378f6a34163d8f8b3199a3baba92a202c41e0",
+      "size": 6049
+    },
+    {
+      "path": ".agents/workflows/docs.md",
+      "sha256": "fa1786e17e5411bfd56995e41baca03529844cc12ee4e63bb835c3da06340bd5",
+      "size": 7627
+    },
+    {
+      "path": ".agents/workflows/orchestrate.md",
+      "sha256": "3837f6e6478825ae7de0b7433dbb365e9e04eb8112a6c18c8176a3cf56fc98d7",
+      "size": 9626
+    },
+    {
+      "path": ".agents/workflows/pdf.md",
+      "sha256": "b78a13ad0db3290387fc3b63ded14a3beab380f52fbeb4ffe46e2306ac2d7950",
+      "size": 3912
+    },
+    {
+      "path": ".agents/workflows/plan.md",
+      "sha256": "e9654f4b61754faa07779f8f41303b5c1fc5d1864ea2a96f45809f746e24ea1c",
+      "size": 8339
+    },
+    {
+      "path": ".agents/workflows/ralph/resources/judge-protocol.md",
+      "sha256": "e602fc184d4d6beac6406572ecc80cb89a3198b7b3fa4aaa064665968236a854",
+      "size": 7875
+    },
+    {
+      "path": ".agents/workflows/ralph.md",
+      "sha256": "f7fcba2c48240b2ac29978ff8699f1a9667006cfd24b7537244f4bd3b8e4e7d4",
+      "size": 11195
+    },
+    {
+      "path": ".agents/workflows/recap.md",
+      "sha256": "1344a2b373a9a9edfaf59bcd317c7505923a47df590f1a3262bf2610faa7a51c",
+      "size": 5162
+    },
+    {
+      "path": ".agents/workflows/review.md",
+      "sha256": "34bff7f9623c2b541860a3b5e7f77ed7fd9b15f09c6676128072224f63ea776a",
+      "size": 5487
+    },
+    {
+      "path": ".agents/workflows/scm.md",
+      "sha256": "a9bf20bc91abda854e08a42c0bbfdd2c5aefc19a4984e35c7ed82c88e596ebd3",
+      "size": 7369
+    },
+    {
+      "path": ".agents/workflows/stack-set.md",
+      "sha256": "5c97eed20752dd731ca7679ccd8e025a7c51d50babe13c9caf99dfea8e19f72e",
+      "size": 9554
+    },
+    {
+      "path": ".agents/workflows/tools.md",
+      "sha256": "eb512d3aeeea6fd1674ae626e497bb95002e3abe2fce3246ace10ca7f6522f57",
+      "size": 5063
+    },
+    {
+      "path": ".agents/workflows/ultrawork/resources/multi-review-protocol.md",
+      "sha256": "41c26316eab324a879884d6625e23b289a2412c5ac8c898726b0857821047d77",
+      "size": 2425
+    },
+    {
+      "path": ".agents/workflows/ultrawork/resources/phase-gates.md",
+      "sha256": "b82abca1dffa519fb7d22ecd2644603b45fd18b9313e2fffdcbec0f84e0dc170",
+      "size": 3271
+    },
+    {
+      "path": ".agents/workflows/ultrawork.md",
+      "sha256": "cc194c6428e5979bb2112d515e9a98192d6ffcd8d74ed5f59d3a7247cf0fd737",
+      "size": 20587
+    },
+    {
+      "path": ".agents/workflows/video.md",
+      "sha256": "b324639643dc3c28bf2e2a4bfcc63902371dcabdbd3c812b7beafa98fc0fa968",
+      "size": 20995
+    },
+    {
+      "path": ".agents/workflows/work.md",
+      "sha256": "4c248041fb9083d824f64f055b3d17ab5c342cd947aad7caf29aac3f6247e223",
+      "size": 8183
+    }
+  ],
+  "checksums": {
+    "algorithm": "sha256"
+  },
+  "metadata": {
+    "skillCount": 31,
+    "workflowCount": 22,
+    "totalFiles": 404
+  }
+}

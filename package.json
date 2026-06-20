@@ -1,0 +1,44 @@
+{
+  "name": "oh-my-agent-workspace",
+  "version": "8.46.0",
+  "private": true,
+  "workspaces": [
+    "cli",
+    "web"
+  ],
+  "scripts": {
+    "build": "bun run --cwd cli build",
+    "dev": "bun run --cwd cli dev",
+    "lint": "bun run --cwd cli lint",
+    "lint:fix": "bun run --cwd cli lint:fix",
+    "prepare": "husky",
+    "sns": "bun scripts/sns/index.ts",
+    "sns:devto": "bun scripts/sns/devto/index.ts",
+    "sns:qiita": "bun scripts/sns/qiita/index.ts",
+    "test": "bun run --cwd cli test",
+    "typecheck": "bunx tsc --noEmit -p tsconfig.json && bunx tsc --noEmit -p web/tsconfig.json",
+    "bench:oma-hook": "bun run cli/__bench__/oma-hook-latency.bench.ts",
+    "web:dev": "bun run --cwd web dev",
+    "web:build": "bun run --cwd web build"
+  },
+  "overrides": {
+    "@types/node": "^24"
+  },
+  "engines": {
+    "node": ">=24.0"
+  },
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      ".agents/skills"
+    ]
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.15",
+    "@commitlint/cli": "20.4.3",
+    "@commitlint/config-conventional": "20.4.3",
+    "husky": "9.1.7"
+  }
+}
